@@ -685,3 +685,65 @@ The agent may repeatedly perform the same task, wasting time and money.
 ### Interview Answer
 
 > **The main security risks are prompt injection, unauthorized tool access, data privacy leaks, hallucinations, and infinite loops. These can be reduced using guardrails, access control, input validation, monitoring, and Human-in-the-Loop approval.**
+
+### Difference between LangChain and LangGraph
+
+### LangChain
+
+**LangChain** is used to build **simple AI applications and agents**. It is best for **linear workflows**, where tasks happen one after another.
+
+**Real-life example:**
+A chatbot answers a question, searches the web, and sends an email in a fixed sequence.
+
+---
+
+### LangGraph
+
+**LangGraph** is used to build **advanced, stateful AI agents**. It supports **loops, branching, memory, and multi-agent workflows**, allowing agents to make decisions and revisit previous steps.
+
+**Real-life example:**
+A job application agent searches for jobs, applies, checks the result, retries if needed, and continues until the goal is completed.
+
+---
+
+### Interview Answer
+
+> **LangChain is best for simple, sequential AI workflows, while LangGraph is best for complex, stateful AI agents that require memory, loops, branching, and multi-step decision-making.**
+
+### LangChain – Real-Life Example
+
+Imagine you ask an AI:
+
+> **"Summarize this PDF and email me the summary."**
+
+The agent performs the steps in order:
+
+1. Read the PDF.
+2. Summarize it.
+3. Send the email.
+
+This is a **fixed, linear workflow**, so **LangChain** is the best choice.
+
+---
+
+### LangGraph – Real-Life Example
+
+Imagine an AI job application agent:
+
+> **"Apply to 20 Software Engineer jobs on LinkedIn."**
+
+The agent:
+
+1. Searches for jobs.
+2. Checks if each job matches your profile.
+3. Applies to the job.
+4. If an application fails, retries or tries another job.
+5. Continues until 20 successful applications are completed.
+
+Since it **makes decisions, loops, retries, and keeps track of progress**, **LangGraph** is the best choice.
+
+---
+
+### One-Line Interview Answer
+
+> **Use LangChain for simple step-by-step workflows, and use LangGraph for intelligent agents that need memory, decision-making, loops, and retries.**
